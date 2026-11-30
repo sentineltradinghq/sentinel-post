@@ -67,3 +67,8 @@ Ejemplo (idea BTC del 27-nov, comentario: "What made you focus on the 57.3K leve
 Thanks man, good question. For me 57.3K is the first line because it's the most recent level that actually got tested. On Nov 25, with the PCE data, BTC flushed to about 57,300 with big 4H volume and a wick below the lower band, and buyers took it back up about 7.5% from there. A lot of long liquidations are also sitting around 57K, so that's where I expect the first reaction.
 I'm not ignoring the lower demand zone though. If we get a 4H close below 57.3K, my next level is the 55,130 low from Nov 20, the climax volume candle. That's the bigger zone. 57.3K is just the first test before it.
 Which zone are you watching?
+
+## Actualizaciones de una idea ya publicada (aprendido 2026-11-30)
+- "Update idea" obliga a elegir un estado del trade (p. ej. "Trading: active", etiqueta azul) y solo se puede usar UNA vez por idea.
+- Para ideas Neutral, o para añadir más texto después, usar "Add note": añade texto sin etiqueta de estado.
+- Al pedir a Claude de escritorio que publique una actualización, indicar cuál de los dos botones usar.
