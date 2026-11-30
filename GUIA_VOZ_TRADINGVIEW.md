@@ -35,9 +35,9 @@ Cada idea de TradingView (la diaria, las extra de noticias y las especiales) va 
 - No repite la idea: da UN dato o nivel clave del momento (lo más llamativo), dice qué está vigilando y termina SIEMPRE con una pregunta fácil de contestar (sí/no, un número, una dirección) para provocar comentarios.
 - Puede decir "I posted my full 4H breakdown on this" pero sin enlaces.
 - Para ideas educativas/especiales: una frase provocadora o un dato sorprendente del tema + pregunta de opinión ("Have you ever...?", "What's your max drawdown?").
-- Momento sugerido: 1–2 horas después de publicar la idea (segundo empujón de visibilidad). Si el precio se movió más de 1 % desde que se escribió, actualizar la cifra antes de publicarlo.
+- Momento (desde 2026-11-29, pedido por YaiYai): el pensamiento se entrega APARTE, unos 60 minutos después de enviar la idea, escrito en ese momento con datos frescos (precio actual), listo para publicar enseguida. No va en el mensaje de la idea.
 - Mismas reglas: sin enlaces externos, sin Discord/Whop, sin promesas, sin nombrar Sentinel Apex/Vertex/Solstice. No hace falta el disclaimer largo.
-- Se entrega en un bloque aparte, listo para pegar, debajo del bloque de la idea.
+- Se entrega en su propio mensaje, en un bloque listo para pegar.
 - TradingView pone sola la etiqueta del símbolo al inicio (p. ej. $SOLUSDT): se DEJA, es lo que liga el pensamiento al símbolo (no es un enlace externo).
 
 Ejemplo (BTC, 2026-11-27):
