@@ -72,3 +72,5 @@ Which zone are you watching?
 - "Update idea" obliga a elegir un estado del trade (p. ej. "Trading: active", etiqueta azul) y solo se puede usar UNA vez por idea.
 - Para ideas Neutral, o para añadir más texto después, usar "Add note": añade texto sin etiqueta de estado.
 - Al pedir a Claude de escritorio que publique una actualización, indicar cuál de los dos botones usar.
+- Open Interest en el gráfico (aprendido 2026-11-30): el indicador 'Open Interest' solo funciona en perpetuos. Si la idea habla del OI de Binance en BTC, hacer el gráfico sobre BINANCE:BTCUSDT.P para que coincida con el texto; en spot (BINANCE:BTCUSDT) solo existe 'Crypto Open Interest' (agregado de exchanges, en USD).
+- Categorías: TradingView exige al menos una. Por defecto en ideas de análisis: Trend analysis, Technical indicators (+ Fundamental analysis si hay noticia). Indicarlas siempre en las instrucciones.
