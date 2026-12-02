@@ -74,3 +74,9 @@ Which zone are you watching?
 - Al pedir a Claude de escritorio que publique una actualización, indicar cuál de los dos botones usar.
 - Open Interest en el gráfico (aprendido 2026-11-30): el indicador 'Open Interest' solo funciona en perpetuos. Si la idea habla del OI de Binance en BTC, hacer el gráfico sobre BINANCE:BTCUSDT.P para que coincida con el texto; en spot (BINANCE:BTCUSDT) solo existe 'Crypto Open Interest' (agregado de exchanges, en USD).
 - Categorías: TradingView exige al menos una. Por defecto en ideas de análisis: Trend analysis, Technical indicators (+ Fundamental analysis si hay noticia). Indicarlas siempre en las instrucciones.
+
+## Su visión de los indicadores (aprendido 2026-12-02, de una respuesta suya sobre el cruce de la muerte)
+- Ningún indicador ni línea en el gráfico es 100 % confiable ni ve el futuro.
+- Lo que hacen es crear una "mente de colmena": mucha gente ve la misma señal (p. ej. un cruce de la muerte), cree que va a caer, y esa masa de dinero es la que mueve el precio.
+- Por eso: no seguirlos ciegamente, pero sí estar atento a ellos y mirar cómo reacciona el precio.
+- Respuesta aprobada (comentario "Death crosses are death in name only..."): "Thanks man, you're right, it's death in name only. No indicator or line on a chart is 100% reliable, and none of them can see the future. What they do is create a kind of hive mind... That's why I don't follow it blindly, but I don't ignore it either. I watch how price reacts when it prints. Do you see it as pure noise, or as a sentiment signal?"
