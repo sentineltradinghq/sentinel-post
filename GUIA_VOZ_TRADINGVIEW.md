@@ -80,3 +80,7 @@ Which zone are you watching?
 - Lo que hacen es crear una "mente de colmena": mucha gente ve la misma señal (p. ej. un cruce de la muerte), cree que va a caer, y esa masa de dinero es la que mueve el precio.
 - Por eso: no seguirlos ciegamente, pero sí estar atento a ellos y mirar cómo reacciona el precio.
 - Respuesta aprobada (comentario "Death crosses are death in name only..."): "Thanks man, you're right, it's death in name only. No indicator or line on a chart is 100% reliable, and none of them can see the future. What they do is create a kind of hive mind... That's why I don't follow it blindly, but I don't ignore it either. I watch how price reacts when it prints. Do you see it as pure noise, or as a sentiment signal?"
+
+## Limpieza en TradingView al publicar (pedido por YaiYai, 2026-12-02)
+- Todo bloque de idea para Claude de escritorio va paso a paso (layout nuevo, símbolo/temporalidad, indicadores integrados, líneas, encuadre, Publish idea, aprobación) y termina con un STEP de limpieza:
+  después de publicar y tener el enlace, BORRAR el layout temporal (la idea publicada guarda su propia captura), volver a abrir "BTC INDICADORES Y ESTRATEGIAS" y NO cambiar nada más de su cuenta (otros layouts, símbolos, temporalidades, indicadores, dibujos, watchlists, alertas, ajustes por defecto, plantillas). Al final confirmar: enlace + layout temporal borrado + nada más cambiado.
