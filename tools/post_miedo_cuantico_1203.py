@@ -13,14 +13,14 @@ l=[59230.98,59297.13,59266.66,59353.24,60207.9,60312.48,60409.39,60243.5,60462.2
 c=[59612.76,59529.63,59397.46,60229.07,60567.19,60551.45,60451.33,60585.4,60697.85,60901.61,60953.91,61300.59,61222.53,61210.64,60650,61091.39,61035.67,60716.98,60511.83,60768.47,60660.9,60490,60396.37,59870.81,59696.32,59864.79,59711.38,59792.58,59860.18,60152.9,59921.15,59891.86,60190,60082.3,59709.73,59639.8,60026.04,60023.54,59846.77,59607.53,59707.26,59756.72,59565.89,59406.87,59804.01,59657.89,59171.35,59208.87,58934.83,59261.05,59526.1,59312.85,59379.71,58704.01,56836.31,56997.31,56173.55,55902.53,53039.4,52929.2,52510.76,51433.95,52483.3,52815.02,54682.14,54060.16,52810.87,51855.73,51356.43,52554.01,53746.4,53906.2]
 n=len(c)
 d.text((80,70),"SENTINEL TRADING",font=f(B,30),fill=GOLD)
-d.text((80,112),"Mercado · lunes 30-nov a jueves 3-dic",font=f(R,26),fill=GREY)
+d.text((80,112),"Mercado · jueves 3 de diciembre",font=f(R,26),fill=GREY)
 d.text((80,172),"El miedo cuántico",font=f(B,66),fill=WHITE)
 d.text((80,252),"tumba a Bitcoin",font=f(B,66),fill=GOLD)
 X0,X1,Y0,Y1=80,1000,370,740
 d.rounded_rectangle([X0-20,Y0-25,X1+20,Y1+25],radius=22,fill=PANEL)
 pmin,pmax=50000,62300
 py=lambda p: Y1-(p-pmin)/(pmax-pmin)*(Y1-Y0)
-for p,col,t in [(61500,GREY,"61.500"),(59612,GREY,"59.612"),(50855,RED,"50.855")]:
+for p,col,t in [(61500,GREY,"61.500"),(57300,GOLD,"57.300"),(55130,GOLD,"55.130"),(50855,RED,"50.855")]:
     y=py(p)
     for x in range(X0,X1-130,18): d.line([(x,y),(x+9,y)],fill=col,width=2)
     d.text((X1-120,y),t,font=f(B,20),fill=col,anchor="lm")
@@ -30,23 +30,26 @@ for i in range(n):
     d.line([(x,py(h[i])),(x,py(l[i]))],fill=col,width=2)
     a,b=sorted([py(o[i]),py(c[i])]); d.rectangle([x-cw*0.33,a,x+cw*0.33,max(b,a+2)],fill=col)
 d.text((X0,Y0-12),"BTC/USDT · 1H",font=f(B,22),fill=GREY)
-stats=[("Precio","~$54.000"),("Mínimo hoy","$50.855"),("Desde el lunes","-9%")]
+d.text((X0+260,Y0-12),"- - soportes que marcamos en TradingView",font=f(R,20),fill=GOLD)
+stats=[("Precio","~$54.000"),("Mínimo hoy","$50.855"),("Caída intradía","-14%")]
 for i,(k,v) in enumerate(stats):
     x=80+i*315
     d.rounded_rectangle([x,790,x+290,905],radius=18,fill=PANEL)
     d.text((x+145,823),k,font=f(R,24),fill=GREY,anchor="mm")
     d.text((x+145,868),v,font=f(B,38),fill=RED if v.startswith("-") else WHITE,anchor="mm")
-pts=[("1","NSA: avances de IA presionan el cifrado actual."),
-     ("2","Pero aclaró: no es una amenaza inmediata."),
-     ("3","Más de $1.000 M en largos liquidados en 4 horas.")]
+pts=[("1","Causa: la NSA alerta que la IA presiona el cifrado."),
+     ("2","Aclaró que no es una amenaza inmediata."),
+     ("3","Perdió 57.300 y 55.130 de un golpe.")]
 for i,(k,t) in enumerate(pts):
-    y=935+i*55
-    d.ellipse([82,y,124,y+42],fill=GOLD); d.text((103,y+21),k,font=f(B,24),fill=BG,anchor="mm")
-    d.text((142,y+21),t,font=f(R,27),fill=WHITE,anchor="lm")
-d.rounded_rectangle([60,1110,1020,1218],radius=18,fill=GOLD)
-d.text((90,1138),"TIP DEL DÍA",font=f(B,24),fill=BG,anchor="lm")
-d.text((90,1182),"Lee la fuente, no el titular, antes de vender.",font=f(B,31),fill=BG,anchor="lm")
-d.line([(80,1240),(1000,1240)],fill=(40,48,66),width=2)
+    y=930+i*52
+    d.ellipse([82,y,122,y+40],fill=GOLD); d.text((102,y+20),k,font=f(B,23),fill=BG,anchor="mm")
+    d.text((140,y+20),t,font=f(R,27),fill=WHITE,anchor="lm")
+d.rounded_rectangle([60,1092,1020,1150],radius=16,outline=GOLD,width=2)
+d.text((540,1121),"Análisis diario en TradingView: YaiGarciaCrypto",font=f(B,27),fill=WHITE,anchor="mm")
+d.rounded_rectangle([60,1162,1020,1232],radius=18,fill=GOLD)
+d.text((90,1197),"TIP:",font=f(B,28),fill=BG,anchor="lm")
+d.text((175,1197),"Lee la fuente, no el titular, antes de vender.",font=f(B,29),fill=BG,anchor="lm")
+d.line([(80,1245),(1000,1245)],fill=(40,48,66),width=2)
 d.text((80,1257),"@sentineltradinghq",font=f(B,28),fill=WHITE)
 d.text((80,1297),"Contenido educativo. No es asesoría financiera.",font=f(R,22),fill=GREY)
-img.save("posts/2026-12/2026-12-03_pm_miedo_cuantico_btc.jpg",quality=92)
+img.save("posts/2026-12/2026-12-03_pm_caida_btc_cuantica.jpg",quality=92)

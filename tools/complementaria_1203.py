@@ -25,14 +25,13 @@ d.rounded_rectangle([60,y1,1020,y1+300],radius=24,fill=PANEL)
 d.text((100,y1+45),"DATO CURIOSO",font=f(B,28),fill=GOLD,anchor="lm")
 for i,t in enumerate(["ETH y SOL tocaron mínimos fuertes,","pero ya recuperaron casi todo el día.","BTC, en cambio, sigue cerca de -8 %:","el miedo apuntó sobre todo a Bitcoin."]):
     d.text((100,y1+110+i*46),t,font=f(R,32),fill=WHITE,anchor="lm")
-# bots
+# tradingview
 y2=1140
 d.rounded_rectangle([60,y2,1020,y2+290],radius=24,fill=PANEL)
-d.text((100,y2+45),"BOTS SENTINEL (desde el lunes)",font=f(B,28),fill=GOLD,anchor="lm")
-d.text((100,y2+105),"5 cierres: 1 ganado, 4 perdidos",font=f(B,34),fill=WHITE,anchor="lm")
-d.text((100,y2+160),"Mejor: SOL 15m Short +13,65 %",font=f(R,30),fill=GREEN,anchor="lm")
-d.text((100,y2+205),"Peor: BTC 15m Long -30,75 %",font=f(R,30),fill=RED,anchor="lm")
-d.text((100,y2+252),"Forward test en vivo, sin capital real.",font=f(R,24),fill=GREY,anchor="lm")
+d.text((100,y2+45),"LO QUE DIJIMOS EN TRADINGVIEW",font=f(B,28),fill=GOLD,anchor="lm")
+for i,t in enumerate(["4 rechazos en 61.000-62.250","Soportes clave: 57.300 y 55.130","Hoy los perdió los dos de un golpe"]):
+    d.text((100,y2+105+i*48),"- "+t,font=f(R,31),fill=WHITE,anchor="lm")
+d.text((100,y2+252),"Sigue el análisis: YaiGarciaCrypto",font=f(B,28),fill=GOLD,anchor="lm")
 # tip
 y3=1470
 d.rounded_rectangle([60,y3,1020,y3+190],radius=24,fill=GOLD)
