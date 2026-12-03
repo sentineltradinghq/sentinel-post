@@ -37,7 +37,7 @@ Cada idea de TradingView (la diaria, las extra de noticias y las especiales) va 
 - Para ideas educativas/especiales: una frase provocadora o un dato sorprendente del tema + pregunta de opinión ("Have you ever...?", "What's your max drawdown?").
 - Momento (desde 2026-11-29, pedido por YaiYai): el pensamiento se entrega APARTE, unos 60 minutos después de enviar la idea, escrito en ese momento con datos frescos (precio actual), listo para publicar enseguida. No va en el mensaje de la idea.
 - Mismas reglas: sin enlaces externos, sin Discord/Whop, sin promesas, sin nombrar Sentinel Apex/Vertex/Solstice. No hace falta el disclaimer largo.
-- Se entrega en su propio mensaje, en un bloque listo para pegar.
+- Se entrega en su propio mensaje, en un bloque listo para pegar en Claude de escritorio CON LA ORDEN incluida (pedido por YaiYai 2026-12-02): "Go to www.tradingview.com, open the symbol page for <SÍMBOLO> and go to the \"Minds\" tab. Create a new Mind on that symbol with the text below. Keep the $<TICKER> tag... No links, no images, no chart. Leave ONE blank line between each paragraph." + "Text:" + el texto + "I approve publishing: click Post / Publish if there is no warning, then give me the link."
 - TradingView pone sola la etiqueta del símbolo al inicio (p. ej. $SOLUSDT): se DEJA, es lo que liga el pensamiento al símbolo (no es un enlace externo).
 
 Ejemplo (BTC, 2026-11-27):
