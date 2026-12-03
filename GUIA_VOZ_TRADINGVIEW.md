@@ -5,7 +5,7 @@ como si las escribiera YaiYai (Yasmani García, cuenta YaiGarciaCrypto). Siguen 
 
 ## Cómo suena
 - Cercano y directo, como un trader explicándole a un amigo. Frases cortas y simples, inglés sencillo (no rebuscado).
-- Arranca con "Ok, so..." o "Ok, quick update on..." (varía un poco para no repetir siempre igual).
+- Arranca con un saludo o palabra que VARÍE (pedido por YaiYai el 2026-12-02: cambiar el "Ok" del inicio): p. ej. "Hey guys, quick update on...", "Alright, so...", "Guys, look at this...". No usar "Ok" en todas; vale para ideas y pensamientos.
 - Explica el porqué de las cosas: "That's why...", "Sounds like good news, right? But look at the other side."
 - Da su postura sin prometer nada: "For me the key zone is...", "What caught my attention today is...", "Here's what I'm watching."
 - Señala lo importante: "Now, something important."
