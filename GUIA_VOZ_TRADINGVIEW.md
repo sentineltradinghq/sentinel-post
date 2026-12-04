@@ -84,3 +84,8 @@ Which zone are you watching?
 ## Limpieza en TradingView al publicar (pedido por YaiYai, 2026-12-02)
 - Todo bloque de idea para Claude de escritorio va paso a paso (layout nuevo, símbolo/temporalidad, indicadores integrados, líneas, encuadre, Publish idea, aprobación) y termina con un STEP de limpieza:
   después de publicar y tener el enlace, BORRAR el layout temporal (la idea publicada guarda su propia captura), volver a abrir "BTC INDICADORES Y ESTRATEGIAS" y NO cambiar nada más de su cuenta (otros layouts, símbolos, temporalidades, indicadores, dibujos, watchlists, alertas, ajustes por defecto, plantillas). Al final confirmar: enlace + layout temporal borrado + nada más cambiado.
+
+## Su confirmación de entrada (dicho por YaiYai, 2026-12-04, al responder "What confirmation are you waiting for before entry?")
+- Cierre de vela 4H (no mecha) con volumen sobre la media en el nivel del plan.
+- Además espera la orden de compra/venta de sus indicadores propios y la señal de su indicador de Open Interest (Sentinel OI) de compra o reversión.
+- En TradingView se dice "my own indicators" / "my own open interest indicator", SIN nombrar Sentinel ni los scripts (regla de no promocionar scripts invite-only).
