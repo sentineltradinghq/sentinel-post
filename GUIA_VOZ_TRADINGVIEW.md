@@ -89,3 +89,9 @@ Which zone are you watching?
 - Cierre de vela 4H (no mecha) con volumen sobre la media en el nivel del plan.
 - Además espera la orden de compra/venta de sus indicadores propios y la señal de su indicador de Open Interest (Sentinel OI) de compra o reversión.
 - En TradingView se dice "my own indicators" / "my own open interest indicator", SIN nombrar Sentinel ni los scripts (regla de no promocionar scripts invite-only).
+
+## Casilla de House Rules y cierre (aprendido 2026-12-08)
+- Claude de escritorio NO puede marcar la casilla "I promise to abide by the House Rules": el sistema bloquea ese clic porque cuenta como aceptar un acuerdo. Lo marca YaiYai a mano y él mismo pulsa "Publish public idea".
+- En los bloques: pedir que deje todo listo en la pantalla "Final touches" y se detenga ahí ("Leave the House Rules box for me, I tick it myself"); después YaiYai avisa en esa misma conversación y Claude de escritorio hace la limpieza.
+- Limpieza: volver a abrir el layout que estaba abierto ANTES (no siempre es "BTC INDICADORES Y ESTRATEGIAS"; el 8-dic era "ETH INDICADORES Y ESTRATEGIAS").
+- Si el panel de Paper Trading ocupa media pantalla, la captura de la idea sale pequeña: YaiYai puede minimizarlo antes de publicar.
