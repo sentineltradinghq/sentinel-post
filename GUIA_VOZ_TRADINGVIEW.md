@@ -95,3 +95,4 @@ Which zone are you watching?
 - En los bloques: pedir que deje todo listo en la pantalla "Final touches" y se detenga ahí ("Leave the House Rules box for me, I tick it myself"); después YaiYai avisa en esa misma conversación y Claude de escritorio hace la limpieza.
 - Limpieza: volver a abrir el layout que estaba abierto ANTES (no siempre es "BTC INDICADORES Y ESTRATEGIAS"; el 8-dic era "ETH INDICADORES Y ESTRATEGIAS").
 - Si el panel de Paper Trading ocupa media pantalla, la captura de la idea sale pequeña: YaiYai puede minimizarlo antes de publicar.
+- (2026-12-08) La idea "BTC 4H: 40.8K Bounce Stuck Under 48.8K" se PERDIÓ: la pantalla "Final touches" desapareció sin publicarse y Claude de escritorio borró el layout en la limpieza. Regla nueva: la limpieza solo se hace si Claude de escritorio ve la idea en el perfil y tiene el enlace; sin enlace, NO borra nada y avisa. En Minds, el panel de alertas puede tapar el botón Post: cerrarlo antes.
