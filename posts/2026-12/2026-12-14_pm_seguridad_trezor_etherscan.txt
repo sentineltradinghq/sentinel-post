@@ -1,0 +1,26 @@
+🔐 Semana negra para la seguridad cripto: Trezor, Etherscan y Ledger
+
+🚨 Lo que pasó
+Hoy Trezor confirmó que su socio logístico Skladon filtró datos de 114.133 clientes: nombres, emails, teléfonos y direcciones de envío. No incluye claves privadas, pero sí quién compró una hardware wallet y dónde vive.
+También hoy, Etherscan informó que atacantes entraron a algunos de sus servidores usando dos fallos de Microsoft. Dice que no hay robo de datos confirmado y no custodia fondos.
+Y el jueves, Ledger avisó de un fallo en versiones viejas de su app de Bitcoin que afecta direcciones Taproot. La solución: actualizar.
+
+🗓️ Resumen desde el jueves
+• BTC ~$46.300: hoy pierde los $47.000 (−2,6 %).
+• ETH ~$1.420 y SOL ~$56,3.
+• Miedo y codicia: sigue en miedo extremo.
+• ETF de BTC: +$571 M la semana pasada, la primera con entradas tras 6 semanas de salidas (~$7.800 M).
+• Mañana sale el PPI de EE. UU. (inflación al productor).
+
+💡 Tip del día: después de una filtración llegan los estafadores. Emails, SMS o llamadas "de soporte" que te piden tu frase semilla o que "verifiques" tu wallet son phishing. Nadie legítimo te pide tus 12 o 24 palabras. Entra siempre escribiendo tú la web oficial, nunca desde un enlace.
+
+👉 Análisis diario en TradingView: YaiGarciaCrypto
+
+¿Guardas tus cripto en hardware wallet, en exchange o en ambos? Te leo 👇
+
+🔗 Comunidad gratis y web: en el primer comentario y en nuestra bio.
+Contenido educativo. No es asesoría financiera.
+
+📰 Fuentes: @cointelegraph The Block Decrypt The Hacker News
+
+#Bitcoin #Cripto #Seguridad #Trezor #Trading #SentinelTrading
