@@ -56,7 +56,7 @@ My plan: if we get a 4H close above 1,730 with volume coming in, I look at 1,750
 
 ## Respuestas a comentarios — desde el 2026-11-27
 YaiYai comparte (captura o texto) los comentarios que recibe en sus ideas y pensamientos de TradingView para que se le prepare la respuesta. Siempre:
-- En inglés, con su voz (cercano, frases cortas, sin rayas largas). Abre agradeciendo corto ("Thanks man, good question.").
+- En inglés, con su voz (cercano, frases cortas, sin rayas largas). Abre agradeciendo corto y NEUTRO, sin "man"/"bro"/"guys" dirigido a la persona, porque no sabemos si es hombre o mujer (pedido por YaiYai 2026-12-14): "Thanks, good question.", "Appreciate it, great point.", "Thanks for the comment." Los ejemplos de abajo con "Thanks man" son anteriores a esta regla: no copiar ese saludo.
 - Responde la pregunta concreta con los datos reales de la idea (niveles, fechas, volumen, por qué ese nivel), sin inventar cifras nuevas; si hace falta, revisar la idea en temas_publicados.md.
 - Si el comentario propone otro nivel o visión, reconocerlo y explicar cómo encaja en su plan (p. ej. "I'm not ignoring the lower zone...").
 - 50–110 palabras, sin enlaces, sin Discord/Whop, sin promesas, sin nombrar Sentinel Apex/Vertex/Solstice.
