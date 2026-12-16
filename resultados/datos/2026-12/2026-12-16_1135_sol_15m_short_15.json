@@ -1,0 +1,15 @@
+{
+ "bot": "SOL 15m Short",
+ "producto": "Sentinel Solstice",
+ "moneda": "SOL",
+ "par": "SOL/USDT:USDT",
+ "lado": "short",
+ "timeframe": "15m",
+ "apalancamiento": 1.0,
+ "resultado_pct": 13.602,
+ "entrada": 61.77,
+ "salida": 53.33,
+ "abierta": "2026-12-09T13:00:02.426520+00:00",
+ "cerrada": "2026-12-16T16:35:02.908000+00:00",
+ "imagen": "resultados/imagenes/2026-12/2026-12-16_1135_sol_15m_short_15.jpg"
+}
