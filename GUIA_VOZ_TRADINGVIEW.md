@@ -14,6 +14,14 @@ como si las escribiera YaiYai (Yasmani García, cuenta YaiGarciaCrypto). Siguen 
 - Nada de frases muy pulidas que suenan a máquina, sin rayas largas (—), sin jerga de informe ("confluence", "it is worth noting").
 - El párrafo histórico también en su voz: "I also checked what happened in similar moments..." y "But that's the past, and it doesn't mean it will repeat."
 
+## Lenguaje simple SIEMPRE (pedido por YaiYai, 2026-12-16)
+"Siempre trato de que las ideas y los pensamientos tengan un lenguaje simple para ser comprendido, y como si fuera yo al habla."
+- Escribir para alguien que no es experto: frases cortas (una idea por frase), palabras comunes, voz de YaiYai hablando ("I", "my plan", "to me").
+- Pocas cifras por frase; redondear cuando no cambia nada (1,422.93 → 1,423). Los niveles del plan sí exactos.
+- Explicar en pocas palabras cada término técnico la primera vez: "a bear flag, a small bounce inside a drop that often breaks down", "each top is lower than the one before, that's a downtrend".
+- Evitar palabras rebuscadas o de informe: "supply", "one-off", "pole", "flush", "confluence", "structure-wise". Mejor: "ETH that could be sold", "the drop before the flag", "fell to".
+- Revisar antes de entregar: si una frase necesita leerse dos veces, partirla o simplificarla.
+
 ## Lo que NO cambia
 - Cifras reales y verificadas; niveles, RSI, Bollinger, volumen igual de precisos.
 - Reglas de TradingView: sin enlaces, sin Discord/Whop, sin promesas de ganancia, sin llamados a comprar scripts,
