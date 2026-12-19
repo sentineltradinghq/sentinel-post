@@ -1,0 +1,15 @@
+{
+ "bot": "Scalper LONG BTC 5m",
+ "producto": "Sentinel Scalper",
+ "moneda": "BTC",
+ "par": "BTC/USDT:USDT",
+ "lado": "long",
+ "timeframe": "5m",
+ "apalancamiento": 5.0,
+ "resultado_pct": -2.45,
+ "entrada": 46953.6,
+ "salida": 46758.1,
+ "abierta": "2026-12-19T08:55:12.906772+00:00",
+ "cerrada": "2026-12-19T17:25:58.355000+00:00",
+ "imagen": "resultados/imagenes/2026-12/2026-12-19_1225_scalper_long_btc_5m_3.jpg"
+}
