@@ -1,0 +1,15 @@
+{
+ "bot": "ETH 15m Short",
+ "producto": "Sentinel Vertex",
+ "moneda": "ETH",
+ "par": "ETH/USDT:USDT",
+ "lado": "short",
+ "timeframe": "15m",
+ "apalancamiento": 2.0,
+ "resultado_pct": -15.912,
+ "entrada": 1482.78,
+ "salida": 1601.37,
+ "abierta": "2026-12-18T14:45:07.813381+00:00",
+ "cerrada": "2026-12-24T15:12:57.679000+00:00",
+ "imagen": "resultados/imagenes/2026-12/2026-12-24_1012_eth_15m_short_9.jpg"
+}
