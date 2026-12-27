@@ -124,3 +124,7 @@ Which zone are you watching?
 - El plan ("My plan") usa los niveles del patrón y de Fibonacci (ruptura, invalidación, objetivo por altura) y el "How I see it" lo resume.
 - En el gráfico: además de los indicadores integrados y las líneas horizontales, dibujar con las herramientas integradas de TradingView el patrón (líneas de tendencia) y el Fibonacci usado. Categorías: Trend analysis, Chart patterns, Technical indicators (Fundamental analysis solo si la idea es de noticia y entonces se quita una).
 - Su voz: "Let's look at the chart structure.", "That's a classic break and retest.", "If it breaks, the height points to around X."
+
+## Estacionalidad de fin de año (pedido por YaiYai, 2026-12-26)
+- YaiYai cree que entre Navidad y Año Nuevo el precio suele caer por toma de ganancias (gente que saca dinero para las fiestas). En ideas de esas fechas, incluir el párrafo histórico de fin de año con datos reales (cierre 26-dic → 31-dic y caída máxima de la semana, desde 2017) y su opinión de la toma de ganancias como OPINIÓN ("To me it makes sense. A lot of people take some profit to close the year...").
+- Si los datos no lo confirman del todo, decirlo con honestidad (26-dic: BTC cayó 7/9 años, ETH solo 3/9 pero con caídas fuertes cuando cayó).
