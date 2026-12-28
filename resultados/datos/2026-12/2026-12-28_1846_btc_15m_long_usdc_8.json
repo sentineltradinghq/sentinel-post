@@ -1,0 +1,15 @@
+{
+ "bot": "BTC 15m Long USDC",
+ "producto": "Sentinel Apex",
+ "moneda": "BTC",
+ "par": "BTC/USDC:USDC",
+ "lado": "long",
+ "timeframe": "15m",
+ "apalancamiento": 2.0,
+ "resultado_pct": 5.894,
+ "entrada": 47650.5,
+ "salida": 49088.4,
+ "abierta": "2026-12-28T07:30:08.078760+00:00",
+ "cerrada": "2026-12-28T23:46:22.092000+00:00",
+ "imagen": "resultados/imagenes/2026-12/2026-12-28_1846_btc_15m_long_usdc_8.jpg"
+}
