@@ -32,7 +32,7 @@ d.text((100,y2+45),"PARA VIGILAR",font=f(B,28),fill=GOLD,anchor="lm")
 for i,t in enumerate(["- Mt. Gox: 34.358 BTC a direcciones",
                       "  nuevas. Sin envío a exchanges aún.",
                       "- Miércoles 30: minutas de la Fed.",
-                      "- Año nuevo con poca liquidez."]):
+                      "- Fin de año: suele salir capital."]):
     d.text((100,y2+110+i*44),t,font=f(R,31),fill=WHITE,anchor="lm")
 y3=1480
 d.rounded_rectangle([60,y3,1020,y3+190],radius=24,fill=GOLD)
