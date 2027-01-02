@@ -1,0 +1,15 @@
+{
+ "bot": "BTC 15m Short",
+ "producto": "Sentinel Apex",
+ "moneda": "BTC",
+ "par": "BTC/USDT:USDT",
+ "lado": "short",
+ "timeframe": "15m",
+ "apalancamiento": 2.0,
+ "resultado_pct": 15.02,
+ "entrada": 50655.2,
+ "salida": 46825.6,
+ "abierta": "2026-12-31T00:30:07.459368+00:00",
+ "cerrada": "2027-01-02T00:13:17.711000+00:00",
+ "imagen": "resultados/imagenes/2027-01/2027-01-01_1913_btc_15m_short_9.jpg"
+}
